@@ -4,6 +4,7 @@ require("lz.n").load {
     ft = "markdown",
     after = function()
       require("render-markdown").setup {
+        win_options = { conceallevel = { default = 0, rendered = 0 } },
         checkbox = {
           enabled = true,
           bullet = false,
@@ -50,7 +51,7 @@ require("lz.n").load {
           language_name = false,
           left_pad = 2,
           right_pad = 2,
-          inline_pad = 1,
+          inline_pad = 0,
           width = "block",
         },
         completions = { lsp = { enabled = true } },
