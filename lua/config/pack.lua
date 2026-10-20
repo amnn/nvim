@@ -1,3 +1,6 @@
+-- WIP: Always load Fujutsu from the local development checkout.
+vim.opt.runtimepath:prepend(vim.fn.expand "~/Code/fujutsu.nvim")
+
 local function github(repository, version, name)
   return {
     src = "https://github.com/" .. repository,
