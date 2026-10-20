@@ -16,6 +16,7 @@ require("lz.n").load {
           ocaml = { "ocamlformat" },
           ["ocaml.interface"] = { "ocamlformat" },
           python = { "black" },
+          racket = { "raco_fmt" },
           rust = { "rustfmt" },
           swift = { "swift" },
           typescript = { "prettier" },
@@ -26,6 +27,11 @@ require("lz.n").load {
           lsp_format = "fallback",
         },
         formatters = {
+          raco_fmt = {
+            command = "raco",
+            args = { "fmt" },
+            stdin = true,
+          },
           cljfmt = {
             command = "cljfmt",
             args = { "fix", "$FILENAME" },

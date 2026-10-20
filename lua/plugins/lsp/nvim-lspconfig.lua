@@ -16,6 +16,7 @@ local filetypes = {
   "objcpp",
   "ocaml",
   "ocaml.interface",
+  "racket",
   "rust",
   "typescript",
   "typescriptreact",
@@ -106,6 +107,11 @@ require("lz.n").load {
         capabilities = capabilities,
       })
 
+      vim.lsp.config("racket_langserver", {
+        capabilities = capabilities,
+        filetypes = { "racket" },
+      })
+
       vim.lsp.config("rust_analyzer", {
         -- Bypass Mason's standalone analyzer: it can lag behind the project's
         -- standard library. Run the rustup shim from the workspace so it also
@@ -187,6 +193,7 @@ require("lz.n").load {
       vim.lsp.enable "gopls"
       vim.lsp.enable "lua_ls"
       vim.lsp.enable "ocamllsp"
+      vim.lsp.enable "racket_langserver"
       vim.lsp.enable "rust_analyzer"
       vim.lsp.enable "clangd"
       vim.lsp.enable "ts_ls"

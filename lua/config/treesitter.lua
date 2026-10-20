@@ -33,6 +33,7 @@ local languages = {
   { parser = "ocaml" },
   { parser = "ocaml_interface", filetypes = { "ocaml.interface" } },
   { parser = "python", filetypes = { "python", "py", "gyp" } },
+  { parser = "racket", context = false },
   { parser = "rust" },
   { parser = "scheme", context = false },
   { parser = "sql", context = false },
