@@ -5,6 +5,19 @@ require("lz.n").load {
     after = function()
       require("render-markdown").setup {
         win_options = { conceallevel = { default = 0, rendered = 0 } },
+        overrides = {
+          buftype = {
+            -- Render documentation popups without revealing markup at the cursor.
+            nofile = {
+              render_modes = true,
+              anti_conceal = { enabled = false },
+              win_options = {
+                conceallevel = { default = 2, rendered = 2 },
+                concealcursor = { default = "nvic", rendered = "nvic" },
+              },
+            },
+          },
+        },
         checkbox = {
           enabled = true,
           bullet = false,
