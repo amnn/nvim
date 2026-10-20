@@ -14,6 +14,10 @@
       "src": "https://github.com/stevearc/conform.nvim",
       "version": ">=0.0.0"
     },
+    "conjure": {
+      "rev": "f01c94468247439b6b1067560a9a3e19e96e06d5",
+      "src": "https://github.com/Olical/conjure"
+    },
     "copilot.vim": {
       "rev": "a12fd5672110c8aa7e3c8419e28c96943ca179be",
       "src": "https://github.com/github/copilot.vim",

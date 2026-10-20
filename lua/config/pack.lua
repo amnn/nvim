@@ -119,6 +119,7 @@ lazy {
   github("stevearc/conform.nvim", vim.version.range "*"),
 
   -- Languages and file types
+  github "Olical/conjure",
   github("saecki/crates.nvim", "stable"),
   github "3rd/image.nvim",
   github "MeanderingProgrammer/render-markdown.nvim",
@@ -177,6 +178,7 @@ require "plugins.lsp.nvim-lspconfig"
 require "plugins.lsp.conform"
 
 -- Languages and file types
+require "plugins.racket.conjure"
 require "plugins.rust.crates"
 require "plugins.markdown.image"
 require "plugins.markdown.render-markdown"
